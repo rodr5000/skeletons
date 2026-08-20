@@ -8,7 +8,7 @@
 <body>
     <script>
 
-        console.log(add7(5))
+        /*console.log(add7(5))
         console.log(multiply(10,3))
         console.log(capitalize("ABCE"))
 
@@ -30,7 +30,19 @@
 
 
             return strcap;
-        } 
+        } */
+
+
+        const arr =[1,2,3,4,5];
+
+        const evenArr = arr.filter((num) => num % 2);
+        const tripledEvenArr = evenArr.map((num) => num * num *num);
+        const sumOfTripledEvens = tripledEvenArr.reduce((total,current) => 
+        { 
+            return total + current
+
+        },0);
+        console.log(sumOfTripledEvens);
 
     </script>
     
